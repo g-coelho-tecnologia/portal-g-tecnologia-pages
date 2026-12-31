@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="Solicite demonstração ou proposta comercial para as soluções da G. Tecnologia.">
+<title>Contato comercial | G. Tecnologia</title><link rel="canonical" href="https://gtechportal.com.br/contato.html">
+<link rel="icon" href="mark.svg?v=3.1" type="image/svg+xml"><link rel="stylesheet" href="style-v4.css">
+</head><body><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html" aria-label="G. Tecnologia, página inicial"><img src="mark.svg?v=3.1" alt="" width="42" height="42"><span>G. Tecnologia</span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" type="button"><span class="hamb" aria-hidden="true"></span>Menu</button>
+<nav id="main-nav" aria-label="Navegação principal"><a href="index.html#solucoes">Soluções</a><a href="empresa.html">Empresa</a><a href="contato.html" aria-current="page">Contato</a><a class="nav-cta" href="contato.html?assunto=demonstracao">Solicitar demonstração</a></nav>
+</div></header><main id="conteudo"><section class="shell contact-layout section"><div><div class="eyebrow"><span class="eyeline"></span> CONTATO COMERCIAL</div><h1>Vamos conversar?</h1>
+<p class="lead">Solicite uma demonstração, proposta ou informações sobre uma solução.</p>
+<div class="contact-aside"><h2>Canais de contato</h2><h3>E-mail institucional</h3><p><a href="mailto:contato@gtechportal.com.br">contato@gtechportal.com.br</a></p>
+<p>Escreva para tratar de informações comerciais, propostas ou parcerias.</p>
+<h3>Formulário comercial</h3><p>Preencha e revise a mensagem no seu aplicativo de e-mail antes de enviar.</p>
+<h3>Privacidade</h3><p><a href="mailto:contato@gtechportal.com.br?subject=Privacidade%20e%20LGPD">Solicitar atendimento sobre dados pessoais</a></p>
+<p><a href="privacidade.html">Consultar aviso de privacidade</a></p></div></div>
+<form class="contact-form" id="commercial-form"><h2>Enviar solicitação</h2><p>Preencha os dados. Seu aplicativo de e-mail será aberto para você revisar e enviar a mensagem.</p><p id="contact-context" class="contact-context" hidden></p>
+<label>Nome <input name="nome" autocomplete="name" required maxlength="100"></label>
+<label>Organização <input name="organizacao" autocomplete="organization" maxlength="150"></label>
+<label>E-mail para retorno <input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+<label>Solução <select name="produto"><option value="">Informações gerais</option><option value="jornada">Jornada Gestão</option><option value="biblioteca">Biblioteca Modular</option><option value="nexo">NEXO Controle Interno</option><option value="almoxarifado">Materiais e Patrimônio</option><option value="rubra">Rubra Studio</option><option value="alvia">Alvia</option></select></label>
+<label>Assunto <select name="assunto"><option value="geral">Informações gerais</option><option value="demonstracao">Demonstração</option><option value="proposta">Proposta comercial</option><option value="implantacao">Implantação</option></select></label>
+<label>Mensagem <textarea name="mensagem" rows="4" maxlength="2500" required placeholder="Conte o que deseja conhecer."></textarea></label>
+<div hidden aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+<p class="form-note">Evite dados sensíveis. Consulte o <a href="privacidade.html">Aviso de Privacidade</a>.</p>
+<div class="form-actions"><button class="btn primary" type="submit">Abrir e-mail para enviar</button></div>
+<p id="form-status" role="status" aria-live="polite"></p>
+</form></section></main><footer class="site-footer"><div class="shell footer-main"><div><a class="brand" href="index.html" aria-label="G. Tecnologia, página inicial"><img src="mark.svg?v=3.1" alt="" width="42" height="42"><span>G. Tecnologia</span></a><p>Desenvolvimento de software e soluções digitais para gestão.</p><a href="mailto:contato@gtechportal.com.br">contato@gtechportal.com.br</a></div>
+<nav aria-label="Links do rodapé"><a href="index.html#solucoes">Soluções</a><a href="empresa.html">Empresa</a><a href="contato.html">Contato</a><a href="privacidade.html">Aviso de Privacidade</a></nav></div>
+<div class="shell footer-bottom"><span>G. COELHO DE MELO LTDA</span><span>CNPJ 69.927.634/0001-90</span></div></footer><script>(() => {
+  const menu = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('#main-nav');
+  function closeMenu() {
+    if (!menu || !nav) return;
+    menu.setAttribute('aria-expanded', 'false');
+    nav.classList.remove('open');
+  }
+  if (menu && nav) {
+    menu.addEventListener('click', () => {
+      const open = menu.getAttribute('aria-expanded') !== 'true';
+      menu.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('open', open);
+    });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        closeMenu(); menu.focus();
+      }
+    });
+    matchMedia('(min-width: 701px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
+  }
+  const previews = {"jornada": {"brand": "Jornada Gestão", "headline": ["Gestão de jornada", "com mais clareza."], "kicker": "GESTÃO DE PESSOAS", "title": "Frequência", "metrics": [["Frequência", "Marcações"], ["Organização", "Escalas"]], "tableTitle": "Acompanhamento de jornada", "rows": [["Equipe administrativa", "Escala semanal"], ["Equipe operacional", "Escala cíclica"], ["Competência mensal", "Apuração"]]}, "biblioteca": {"brand": "Biblioteca Modular", "headline": ["Seu acervo", "bem organizado."], "kicker": "GESTÃO DE BIBLIOTECAS", "title": "Acervo", "metrics": [["Acervo", "Catálogo"], ["Atendimento", "Circulação"]], "tableTitle": "Movimentação do acervo", "rows": [["Catálogo de obras", "Acervo"], ["Empréstimos", "Circulação"], ["Transferências", "Unidades"]]}, "nexo": {"brand": "NEXO Controle Interno", "headline": ["Controle interno", "com dados organizados."], "kicker": "CONTROLE INTERNO", "title": "Controle interno", "metrics": [["Dados", "Fontes"], ["Consultas", "Análise"]], "tableTitle": "Acompanhamento contábil", "rows": [["Receitas", "Classificação"], ["Registros contábeis", "Fontes"], ["Relatório por período", "Análise"]]}, "almoxarifado": {"brand": "Materiais e Patrimônio", "headline": ["Materiais e patrimônio", "sob acompanhamento."], "kicker": "MATERIAIS E PATRIMÔNIO", "title": "Estoque", "metrics": [["Estoque", "Materiais"], ["Operações", "Movimentos"]], "tableTitle": "Movimentação de materiais", "rows": [["Recebimento", "Pedido"], ["Requisição", "Aprovação"], ["Inventário", "Conferência"]]}, "rubra": {"brand": "Rubra Studio", "headline": ["Documentos digitais", "com Rubra Studio."], "kicker": "DOCUMENTOS E DESIGN", "title": "Documentos", "metrics": [["Criação", "Projetos"], ["Validação", "Revisão"]], "tableTitle": "Documentos e exportações", "rows": [["Documento", "Edição"], ["Prancheta", "Design"], ["Arquivo PDF", "Exportação"]]}, "alvia": {"brand": "Alvia", "headline": ["Alvia para saúde digital", "em desenvolvimento."], "kicker": "GESTÃO EM SAÚDE", "title": "Gestão em saúde", "metrics": [["Território", "Cadastros"], ["Atendimento", "Agenda"]], "tableTitle": "Acompanhamento assistencial", "rows": [["Território", "Cadastro"], ["Agenda", "Horários"], ["Atendimento", "Registro"]]}};
+  const buttons = [...document.querySelectorAll('[data-preview]')];
+  const title = document.querySelector('#mock-title');
+  const rows = document.querySelector('#mock-rows');
+  function showPreview(key) {
+    const data = previews[key];
+    if (!data || !title || !rows) return;
+    const lead = document.querySelector('#hero-title-lead');
+    const accent = document.querySelector('#hero-title-accent');
+    if (lead && accent) {
+      lead.textContent = data.headline[0];
+      accent.textContent = data.headline[1];
+    }
+    const wrap = document.querySelector('.preview-wrap');
+    const brand = document.querySelector('#mock-brand');
+    const mark = document.querySelector('#mock-mark');
+    const template = document.querySelector('#mark-' + key);
+    if (wrap) wrap.dataset.brand = key;
+    if (brand) brand.textContent = data.brand;
+    if (mark && template) mark.replaceChildren(template.content.cloneNode(true));
+    title.textContent = data.title;
+    const kicker = document.querySelector('#mock-kicker');
+    const tableTitle = document.querySelector('#mock-table-title');
+    if (kicker) kicker.textContent = data.kicker;
+    if (tableTitle) tableTitle.textContent = data.tableTitle;
+    document.querySelectorAll('.mock-metrics > div').forEach((el,i) => {
+      const label = el.querySelector('small');
+      const value = el.querySelector('b');
+      if (label) label.textContent = data.metrics[i][0];
+      if (value) value.textContent = data.metrics[i][1];
+    });
+    rows.replaceChildren(...data.rows.map(([name, type]) => {
+      const row = document.createElement('div'); row.className = 'mock-row';
+      const a = document.createElement('span'); a.textContent = name;
+      const b = document.createElement('span'); b.textContent = type;
+      row.append(a,b); return row;
+    }));
+    buttons.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.preview === key)));
+  }
+  buttons.forEach(b => b.addEventListener('click', () => showPreview(b.dataset.preview)));
+  if (buttons.length) showPreview('jornada');
+  const filters = [...document.querySelectorAll('[data-filter]')];
+  const cards = [...document.querySelectorAll('.solution-card[data-category]')];
+  const search = document.querySelector('#portfolio-search');
+  const clearSearch = document.querySelector('#clear-search');
+  const empty = document.querySelector('#empty-results');
+  const reset = document.querySelector('#reset-filters');
+  let category = 'all';
+  const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  function applyFilters() {
+    const query = normalize(search?.value || '');
+    const terms = query.split(/\s+/).filter(Boolean);
+    let count = 0;
+    cards.forEach(card => {
+      const text = normalize(card.dataset.search || card.textContent);
+      const visible = (category === 'all' || card.dataset.category === category) && terms.every(term => text.includes(term));
+      card.hidden = !visible;
+      if (visible) count++;
+    });
+    filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
+    if (clearSearch) clearSearch.hidden = !query;
+    if (empty) empty.hidden = count !== 0;
+    const status = document.querySelector('#filter-status');
+    if (status) status.textContent = count + (count === 1 ? ' solução exibida.' : ' soluções exibidas.');
+  }
+  filters.forEach(button => button.addEventListener('click', () => { category = button.dataset.filter; applyFilters(); }));
+  search?.addEventListener('input', applyFilters);
+  clearSearch?.addEventListener('click', () => { search.value = ''; applyFilters(); search.focus(); });
+  reset?.addEventListener('click', () => { category = 'all'; search.value = ''; applyFilters(); search.focus(); });
+  if (cards.length) applyFilters();
+  const routine = document.querySelector('#routine');
+  if (routine) {
+    const result = document.querySelector('#finder-result');
+    const name = document.querySelector('#finder-name');
+    const description = document.querySelector('#finder-description');
+    const productLink = document.querySelector('#finder-product');
+    const contactLink = document.querySelector('#finder-contact');
+    const choices = {
+      rubra:['Rubra Studio','Crie e revise documentos e materiais visuais em pranchetas.'],
+      jornada:['Jornada Gestão','Organize jornadas, marcações e apuração de frequência.'],
+      biblioteca:['Biblioteca Modular','Organize o acervo, os leitores e a circulação de obras.'],
+      nexo:['NEXO Controle Interno','Consulte fontes contábeis e relatórios para o controle interno.'],
+      almoxarifado:['Materiais e Patrimônio','Acompanhe recebimentos, requisições, inventários e bens.']
+    };
+    function showChoice() {
+      const key = routine.value;
+      const choice = choices[key];
+      result.hidden = !choice;
+      if (!choice) return;
+      name.textContent = choice[0];
+      description.textContent = choice[1];
+      productLink.href = key + '.html';
+      contactLink.href = 'contato.html?produto=' + key + '&assunto=demonstracao';
+    }
+    routine.addEventListener('change', showChoice);
+    showChoice();
+  }
+  const form = document.querySelector('#commercial-form');
+  if (!form) return;
+  const params = new URLSearchParams(location.search);
+  const products = ['jornada','biblioteca','nexo','almoxarifado','rubra','alvia'];
+  const subjects = ['geral','demonstracao','proposta','implantacao'];
+  if (products.includes(params.get('produto'))) form.elements.produto.value = params.get('produto');
+  if (subjects.includes(params.get('assunto'))) form.elements.assunto.value = params.get('assunto');
+  const status = document.querySelector('#form-status');
+  const productNames = { '':'Informações gerais', jornada:'Jornada Gestão', biblioteca:'Biblioteca Modular', nexo:'NEXO Controle Interno', almoxarifado:'Materiais e Patrimônio', rubra:'Rubra Studio', alvia:'Alvia' };
+  const subjectNames = { geral:'Informações gerais', demonstracao:'Demonstração', proposta:'Proposta comercial', implantacao:'Implantação' };
+  const context = document.querySelector('#contact-context');
+  const showContext = context && (products.includes(params.get('produto')) || subjects.includes(params.get('assunto')));
+  function updateContext() {
+    if (!showContext) return;
+    context.textContent = 'Solicitação sobre ' + productNames[form.elements.produto.value] + ' · ' + subjectNames[form.elements.assunto.value];
+    context.hidden = false;
+  }
+  updateContext();
+  form.elements.produto.addEventListener('change', updateContext);
+  form.elements.assunto.addEventListener('change', updateContext);
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = Object.fromEntries(new FormData(form));
+    const subject = subjectNames[data.assunto] + ' — ' + productNames[data.produto];
+    const body = [
+      'Nome: ' + data.nome,
+      'Organização: ' + (data.organizacao || 'Não informada'),
+      'E-mail para retorno: ' + data.email,
+      'Solução: ' + productNames[data.produto],
+      'Assunto: ' + subjectNames[data.assunto],
+      '',
+      'Mensagem:',
+      data.mensagem
+    ].join('\n');
+    status.textContent = 'Revise a mensagem no seu aplicativo de e-mail e envie para concluir.';
+    location.href = 'mailto:contato@gtechportal.com.br?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script></body></html>
